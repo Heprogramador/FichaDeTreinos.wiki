@@ -1,0 +1,1 @@
+cada treino pode ser dividido por categoria superior ou inferior. 
